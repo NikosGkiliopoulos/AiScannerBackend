@@ -1,0 +1,20 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Environment Variables (Secrets)
+.env
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyCharm / IDE settings
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
